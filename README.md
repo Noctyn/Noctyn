@@ -7,7 +7,6 @@
 | 项目 | 简介 | 技术栈 |
 | :--- | :--- | :--- |
 | [bilibili-comment-exporter](https://github.com/Noctyn/bilibili-comment-exporter) | B 站视频 / UP 主空间评论区导出油猴脚本（支持楼中楼与统计看板） | JavaScript |
-| [bilibili-evolved-comment-exporter](https://github.com/Noctyn/bilibili-evolved-comment-exporter) | Bilibili-Evolved 全站评论区导出自定义组件 | TypeScript |
 | [bili-ip](https://github.com/Noctyn/bili-ip) | 给 B 站网页版补全 IP 属地显示的油猴脚本 | JavaScript |
 | [bili-trans](https://github.com/Noctyn/bili-trans) | 给 B 站网页版评论区添加手机 APP 原生翻译功能 | JavaScript |
 | [bilibili-auto-dark](https://github.com/Noctyn/bilibili-auto-dark) | B 站夜间模式跟随系统自动切换油猴脚本 | JavaScript |
