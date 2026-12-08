@@ -95,15 +95,15 @@
 | :--- | :--- | :--- | :--- |
 | [bilibili-comment-exporter](https://github.com/Noctyn/bilibili-comment-exporter) | B 站视频 / UP 主空间评论区导出油猴脚本（含楼中楼与统计看板） | JavaScript | [Greasy Fork](https://greasyfork.org/zh-CN/scripts/582735) |
 | [bili-ip](https://github.com/Noctyn/bili-ip) | 给 B 站网页版补全 IP 属地显示（视频、评论、动态、主页、名片） | JavaScript | [Greasy Fork](https://greasyfork.org/zh-CN/scripts/609741) |
-| [bili-trans](https://github.com/Noctyn/bili-trans) | 给 B 站网页版评论区及楼中楼添加手机 APP 原生 gRPC 翻译功能 | JavaScript | [GitHub](https://github.com/Noctyn/bili-trans) |
-| [bilibili-auto-dark](https://github.com/Noctyn/bilibili-auto-dark) | B 站网页版夜间模式跟随系统自动切换 | JavaScript | [GitHub](https://github.com/Noctyn/bilibili-auto-dark) |
+| [bili-trans](https://github.com/Noctyn/bili-trans) | 给 B 站网页版评论区及楼中楼添加手机 APP 原生 gRPC 翻译功能 | JavaScript | [Greasy Fork](https://greasyfork.org/zh-CN/scripts/609781) |
+| [bilibili-auto-dark](https://github.com/Noctyn/bilibili-auto-dark) | B 站网页版夜间模式跟随系统自动切换 | JavaScript | [Greasy Fork](https://greasyfork.org/zh-CN/scripts/609786) |
 
 #### 2. 漫画 / Mihon 生态
 
 | 项目 | 简介 | 技术栈 | 状态 |
 | :--- | :--- | :--- | :--- |
 | [copy2mihon](https://github.com/Noctyn/copy2mihon) | 拷贝漫画书架与阅读历史导出至 Mihon / Tachiyomi 备份（支持双向合并） | Python | Active |
-| [copy2mihon-script](https://github.com/Noctyn/copy2mihon-script) | 在浏览器中将拷贝漫画书架与历史直接导出为 Mihon 备份的油猴脚本 | JavaScript | Active |
+| [copy2mihon-script](https://github.com/Noctyn/copy2mihon-script) | 在浏览器中将拷贝漫画书架与历史直接导出为 Mihon 备份的油猴脚本 | JavaScript | [Greasy Fork](https://greasyfork.org/zh-CN/scripts/609782) |
 | [zai2mihon](https://github.com/Noctyn/zai2mihon) | 将再漫画 (ZaiManhua) 书架订阅与阅读历史导出为 Mihon 备份 | Python | Active |
 | [CopyManga-Vue](https://github.com/Noctyn/CopyManga-Vue) | Vue 3 + Cloudflare Workers 构建的拷贝漫画现代 Web 客户端 | Vue / TypeScript | Active |
 | [dmzj2mihon](https://github.com/Noctyn/dmzj2mihon) | 动漫之家 (dmzj) 订阅数据备份并导入至 Mihon / Tachiyomi | Python | Archived |
@@ -117,9 +117,9 @@
 | [x-location](https://github.com/Noctyn/x-location) | X (Twitter) 账号归属地标注与异常提示油猴脚本 | JavaScript | [Greasy Fork](https://greasyfork.org/zh-CN/scripts/602309) |
 | [yt-native-translator](https://github.com/Noctyn/yt-native-translator) | YouTube 评论区原生翻译（免 API Key） | JavaScript | [Greasy Fork](https://greasyfork.org/zh-CN/scripts/602312) |
 | [discord-chat-translator](https://github.com/Noctyn/discord-chat-translator) | Discord 网页端聊天消息增强翻译（悬停 / 视口批量翻译） | JavaScript | [Greasy Fork](https://greasyfork.org/zh-CN/scripts/602535) |
-| [tieba-archiver-userscript](https://github.com/Noctyn/tieba-archiver-userscript) | 百度贴吧帖子存档油猴脚本（客户端 Protobuf 接口抓取与 JSON 导出） | JavaScript | [GitHub](https://github.com/Noctyn/tieba-archiver-userscript) |
-| [youtube-oops-account-switcher](https://github.com/Noctyn/youtube-oops-account-switcher) | YouTube `/oops` 限制页 Google 账号快速切换助手 | JavaScript | [GitHub](https://github.com/Noctyn/youtube-oops-account-switcher) |
-| [agy-dark](https://github.com/Noctyn/agy-dark) | Google Antigravity 认证页原生级夜间模式油猴脚本 | JavaScript | [GitHub](https://github.com/Noctyn/agy-dark) |
+| [tieba-archiver-userscript](https://github.com/Noctyn/tieba-archiver-userscript) | 百度贴吧帖子存档油猴脚本（客户端 Protobuf 接口抓取与 JSON 导出） | JavaScript | [Greasy Fork](https://greasyfork.org/zh-CN/scripts/609783) |
+| [youtube-oops-account-switcher](https://github.com/Noctyn/youtube-oops-account-switcher) | YouTube `/oops` 限制页 Google 账号快速切换助手 | JavaScript | [Greasy Fork](https://greasyfork.org/zh-CN/scripts/609784) |
+| [agy-dark](https://github.com/Noctyn/agy-dark) | Google Antigravity 认证页原生级夜间模式油猴脚本 | JavaScript | [Greasy Fork](https://greasyfork.org/zh-CN/scripts/609785) |
 
 #### 4. 工具 & Cloudflare Workers
 
