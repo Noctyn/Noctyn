@@ -77,7 +77,7 @@
 
 <div align="center">
 
-<img src="https://count.getloli.com/@Noctyn?name=Noctyn&theme=nixietube-1&padding=7&offset=0&align=center&scale=0.5&pixelated=1&darkmode=auto" alt="Visitor Counter" />
+<img src="https://count.getloli.com/@Noctyn?name=Noctyn&theme=rule34&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto" alt="Visitor Counter" />
 
 <br/>
 
