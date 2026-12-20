@@ -1,6 +1,6 @@
 <div align="center">
 
-<img alt="Noctyn" src="./assets/banner-night.webp" width="100%" />
+<img alt="Noctyn" src="./assets/banner.webp" width="100%" />
 
 <br/>
 
