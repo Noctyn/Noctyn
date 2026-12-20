@@ -50,6 +50,8 @@
 
 <img src="https://count.getloli.com/@Noctyn?name=Noctyn&theme=moebooru&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto" alt="Noctyn Moe Visitor Counter" />
 
+<br/>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
@@ -59,11 +61,12 @@
 <h3>🪄 魔法技能树 · Skill Tree ✦</h3>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,py,vue,astro,go,cloudflare,tailwind,vite,nodejs,git,vscode&perline=12&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,py,vue,astro,go,cloudflare,tailwind,vite,nodejs,git,vscode&perline=12&theme=light" />
-  <img alt="Tech Stack" src="https://skillicons.dev/icons?i=ts,js,py,vue,astro,go,cloudflare,tailwind,vite,nodejs,git,vscode&perline=12&theme=dark" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Cvue%2Castro%2Cgo%2Ccloudflare%2Ctailwind%2Cvite%2Cnodejs%2Cgit%2Cvscode&perline=12&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Cvue%2Castro%2Cgo%2Ccloudflare%2Ctailwind%2Cvite%2Cnodejs%2Cgit%2Cvscode&perline=12&theme=light" />
+  <img alt="Tech Stack" src="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Cvue%2Castro%2Cgo%2Ccloudflare%2Ctailwind%2Cvite%2Cnodejs%2Cgit%2Cvscode&perline=12&theme=dark" />
 </picture>
 
+<br/>
 <br/>
 
 <img src="https://img.shields.io/badge/Tampermonkey-%E6%B2%B9%E7%8C%B4%E9%AD%94%E6%B3%95-f472b6?style=flat-square&logo=tampermonkey&logoColor=white" alt="Tampermonkey" />
@@ -71,6 +74,8 @@
 <img src="https://img.shields.io/badge/Mihon-%E6%BC%AB%E7%94%BB%E7%94%9F%E6%80%81-38bdf8?style=flat-square&logo=bookstack&logoColor=white" alt="Mihon" />
 <img src="https://img.shields.io/badge/Protobuf-%E5%8D%8F%E8%AE%AE%E8%A7%A3%E6%9E%90-a855f7?style=flat-square&logo=google&logoColor=white" alt="Protobuf" />
 <img src="https://img.shields.io/badge/ACGN-%E6%B7%B1%E5%A4%9C%E8%BF%BD%E7%95%AA%E4%B8%AD-fb7185?style=flat-square&logo=anilist&logoColor=white" alt="ACGN" />
+
+<br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
