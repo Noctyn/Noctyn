@@ -20,17 +20,17 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Generate Sakura Contribution Snake SVGs
+      - name: Generate Contribution Snake SVGs
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake.svg?palette=github-light&color_snake=#ec4899&color_dots=#fdf2f8,#fbcfe8,#f472b6,#c084fc,#9333ea&color_dot_border=#f9d8ec
-            dist/github-snake-dark.svg?palette=github-dark&color_snake=#f472b6&color_dots=#1c1730,#4c1d95,#7e22ce,#c026d3,#f472b6&color_dot_border=#2c2147
+            dist/github-snake.svg?palette=github-light&color_snake=#0284c7&color_dots=#f1f5f9,#bae6fd,#7dd3fc,#38bdf8,#0284c7&color_dot_border=#e2e8f0
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#38bdf8&color_dots=#161b22,#0c4a6e,#0369a1,#0284c7,#38bdf8&color_dot_border=#1e293b
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Generate Daily Galgame Anime Quote SVGs
+      - name: Generate Daily Anime Quote SVGs
         run: python3 scripts/generate_quote_svg.py --out-dir dist
 
       - name: Push generated assets to output branch
